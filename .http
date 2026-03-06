@@ -1,0 +1,8 @@
+PATCH http://localhost:3000/api/user/profile/update
+Content-Type: application/json
+Authorization: c93b22a3-7d28-493c-b23e-826a57d0acd2
+
+{
+  "name": "admin",
+  "username": "admin"
+}
